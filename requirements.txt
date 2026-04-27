@@ -1,0 +1,15 @@
+ultralytics>=8.1.24
+opencv-python>=4.9.0.80
+numpy>=1.26.4
+pandas>=2.2.1
+easyocr>=1.7.1
+
+requests>=2.31.0
+tqdm>=4.66.2
+sqlalchemy>=2.0.28
+pydantic>=2.6.3
+fastapi>=0.110.0
+uvicorn>=0.27.1
+python-multipart>=0.0.9
+albumentations>=1.4.2
+streamlit>=1.30.0
